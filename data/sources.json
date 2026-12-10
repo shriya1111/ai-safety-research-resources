@@ -1,0 +1,310 @@
+[
+  {
+    "category": "events",
+    "name": "Luma SF",
+    "url": "https://lu.ma/sf",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "Mox",
+    "url": "https://www.moxsf.com/",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "Constellation",
+    "url": "https://constellation.org/",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "Foresight",
+    "url": "https://foresight.org/",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "Stanford",
+    "url": "https://events.stanford.edu/",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "Berkeley",
+    "url": "https://events.berkeley.edu/",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "AGI House",
+    "url": "https://agihouse.org/",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "Frontier Tower",
+    "url": "https://frontiertower.io/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/careers",
+    "type": "greenhouse",
+    "board": "anthropic"
+  },
+  {
+    "category": "roles",
+    "name": "OpenAI",
+    "url": "https://openai.com/careers/",
+    "type": "ashby",
+    "board": "openai"
+  },
+  {
+    "category": "roles",
+    "name": "METR",
+    "url": "https://metr.org/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "Redwood Research",
+    "url": "https://www.redwoodresearch.org/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "Goodfire",
+    "url": "https://www.goodfire.ai/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "FAR.AI",
+    "url": "https://far.ai/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "Thinking Machines",
+    "url": "https://thinkingmachines.ai/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "Apollo Research",
+    "url": "https://www.apolloresearch.ai/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/",
+    "type": "manual"
+  },
+  {
+    "category": "roles",
+    "name": "AI Safety Jobs",
+    "url": "https://www.aisafety.com/jobs",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "MATS",
+    "url": "https://www.matsprogram.org/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "Constellation",
+    "url": "https://constellation.org/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "BlueDot",
+    "url": "https://bluedot.org/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "AI Safety Camp",
+    "url": "https://aisafety.camp/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "ARENA",
+    "url": "https://www.arena.education/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "AI Safety Builders",
+    "url": "https://aisafety.builders/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "LASR Labs",
+    "url": "https://lasrlabs.org/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "NeurIPS",
+    "url": "https://neurips.cc/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "ICML",
+    "url": "https://icml.cc/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "ICLR",
+    "url": "https://iclr.cc/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "COLM",
+    "url": "https://colmweb.org/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "FAccT",
+    "url": "https://facctconference.org/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "CoRL",
+    "url": "https://www.corl.org/",
+    "type": "manual"
+  },
+  {
+    "category": "conferences",
+    "name": "RSS",
+    "url": "https://roboticsconference.org/",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "CAIS",
+    "url": "https://safe.ai/",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "Nebius",
+    "url": "https://nebius.com/nebius-research-grants",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "Modal",
+    "url": "https://modal.com/",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "NVIDIA",
+    "url": "https://developer.nvidia.com/",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "Google Cloud",
+    "url": "https://cloud.google.com/",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "AWS",
+    "url": "https://aws.amazon.com/",
+    "type": "manual"
+  },
+  {
+    "category": "compute",
+    "name": "Templar",
+    "url": "https://www.tplr.ai/",
+    "type": "manual"
+  },
+  {
+    "category": "grants",
+    "name": "Foresight",
+    "url": "https://foresight.org/grants/",
+    "type": "manual"
+  },
+  {
+    "category": "grants",
+    "name": "Longview",
+    "url": "https://www.longview.org/",
+    "type": "manual"
+  },
+  {
+    "category": "grants",
+    "name": "Survival and Flourishing Fund",
+    "url": "https://survivalandflourishing.fund/",
+    "type": "manual"
+  },
+  {
+    "category": "grants",
+    "name": "Emergent Ventures",
+    "url": "https://www.mercatus.org/emergent-ventures",
+    "type": "manual"
+  },
+  {
+    "category": "grants",
+    "name": "NSF",
+    "url": "https://www.nsf.gov/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "Thiel Fellowship",
+    "url": "https://thielfellowship.org/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "Y Combinator",
+    "url": "https://www.ycombinator.com/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "AI Grant",
+    "url": "https://aigrant.com/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "1517 Fund",
+    "url": "https://www.1517fund.com/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "South Park Commons",
+    "url": "https://www.southparkcommons.com/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "HF0",
+    "url": "https://www.hf0.com/",
+    "type": "manual"
+  },
+  {
+    "category": "startup",
+    "name": "NVIDIA Inception",
+    "url": "https://www.nvidia.com/en-us/startups/",
+    "type": "manual"
+  }
+]
