@@ -1,6 +1,42 @@
 [
   {
     "category": "events",
+    "name": "AISafety.com Events",
+    "url": "https://aisafety.com/events",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "FAR.AI Events",
+    "url": "https://www.far.ai/events",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "AI Horizons Forum",
+    "url": "https://www.aihorizonsforum.org/",
+    "type": "manual"
+  },
+  {
+    "category": "fellowships",
+    "name": "AISafety.com Training",
+    "url": "https://aisafety.com/training",
+    "type": "manual"
+  },
+  {
+    "category": "grants",
+    "name": "AISafety.com Funding",
+    "url": "https://aisafety.com/funding",
+    "type": "manual"
+  },
+  {
+    "category": "events",
+    "name": "EA Global",
+    "url": "https://www.effectivealtruism.org/ea-global",
+    "type": "manual"
+  },
+  {
+    "category": "events",
     "name": "Luma SF",
     "url": "https://lu.ma/sf",
     "type": "manual"
