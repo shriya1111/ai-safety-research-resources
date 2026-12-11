@@ -24,8 +24,8 @@ for s in read("sources.json"):
     except Exception as e:
         errors.append(dict(source=s["name"],message=str(e)))
         for k,v in old.items():
-            if v["source"]==s["name"] and v["category"]==s["category"]: items[k]=v
+            if v.get("source")==s["name"] and v["category"]==s["category"]: items[k]=v
 for x in read("manual.json"):
-    add(dict(name=x["organization"],category=x["category"]),x["title"],x["url"],x.get("location",""),x.get("description",""),x.get("deadline"),x.get("start"))
-items=[x for x in items.values() if not (x.get("deadline") or x.get("start")) or (x.get("deadline") or x.get("start"))[:10]>=now[:10]]
+    items[x["id"]]=dict(x, source=x.get("source",x["organization"]))
+items=[x for x in items.values() if not (x.get("deadline") or x.get("start")) or (x.get("start") or x.get("deadline"))[:10].ljust(10,"9")>=now[:10]]
 (root/"opportunities.json").write_text(json.dumps(dict(updated=now,items=items,errors=errors),indent=2)+"\n")
