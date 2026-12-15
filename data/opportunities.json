@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:58:43.208484+00:00",
+  "updated": "2026-12-15T12:19:57.370683+00:00",
   "items": [
     {
       "id": "7a703ed4f90440765bf7",
@@ -15,12 +15,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "c0f619b921926c76e415",
+      "id": "3bece882cf3acf3456a4",
       "title": "Applied AI Architect,Cybersecurity",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Sydney, Australia",
+      "location": "Singapore",
       "description": "",
       "deadline": null,
       "start": null,
@@ -28,12 +28,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "3bece882cf3acf3456a4",
+      "id": "c0f619b921926c76e415",
       "title": "Applied AI Architect,Cybersecurity",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Singapore",
+      "location": "Sydney, Australia",
       "description": "",
       "deadline": null,
       "start": null,
@@ -158,16 +158,16 @@
       "source": "Anthropic"
     },
     {
-      "id": "949ebfb97f36acfd12a2",
+      "id": "5a14d4e67504224041df",
       "title": "Cybersecurity Sales Specialist",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449091008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "location": "Tokyo, Japan",
       "description": "",
       "deadline": null,
       "start": null,
-      "discovered": "2026-12-12T07:56:28.747092+00:00",
+      "discovered": "2026-12-14T05:58:43.208484+00:00",
       "source": "Anthropic"
     },
     {
@@ -184,16 +184,16 @@
       "source": "Anthropic"
     },
     {
-      "id": "5a14d4e67504224041df",
+      "id": "949ebfb97f36acfd12a2",
       "title": "Cybersecurity Sales Specialist",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449091008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Tokyo, Japan",
+      "location": "Austin, TX | Remote-Friendly, United States; Boston, MA; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
       "description": "",
       "deadline": null,
       "start": null,
-      "discovered": "2026-12-14T05:58:43.208484+00:00",
+      "discovered": "2026-12-12T07:56:28.747092+00:00",
       "source": "Anthropic"
     },
     {
@@ -457,12 +457,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "241cac8db3008e3c26cc",
+      "id": "0aef5016e989d8f05565",
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Tokyo, Japan",
+      "location": "London, UK",
       "description": "",
       "deadline": null,
       "start": null,
@@ -470,12 +470,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "f1d7ccf01af8b573f482",
+      "id": "07828f6ceb142ac7c023",
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Seoul, South Korea",
+      "location": "Singapore",
       "description": "",
       "deadline": null,
       "start": null,
@@ -496,12 +496,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "0aef5016e989d8f05565",
+      "id": "f1d7ccf01af8b573f482",
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "London, UK",
+      "location": "Seoul, South Korea",
       "description": "",
       "deadline": null,
       "start": null,
@@ -509,12 +509,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "07828f6ceb142ac7c023",
+      "id": "241cac8db3008e3c26cc",
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Singapore",
+      "location": "Tokyo, Japan",
       "description": "",
       "deadline": null,
       "start": null,
@@ -613,12 +613,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "9a8b9fdd6fab31e48249",
+      "id": "e6fc408c0fccef0967d1",
       "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412334008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "San Francisco, CA | New York City, NY",
+      "location": "Z\u00fcrich, CH",
       "description": "",
       "deadline": null,
       "start": null,
@@ -626,12 +626,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "e6fc408c0fccef0967d1",
+      "id": "9a8b9fdd6fab31e48249",
       "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412334008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Z\u00fcrich, CH",
+      "location": "San Francisco, CA | New York City, NY",
       "description": "",
       "deadline": null,
       "start": null,
@@ -717,12 +717,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "043fb7b15532bd73f61a",
+      "id": "cee377f5be8e9a218285",
       "title": "Research Engineer, Machine Learning (RL Velocity)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "London, UK",
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
       "description": "",
       "deadline": null,
       "start": null,
@@ -730,12 +730,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "cee377f5be8e9a218285",
+      "id": "043fb7b15532bd73f61a",
       "title": "Research Engineer, Machine Learning (RL Velocity)",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
+      "location": "London, UK",
       "description": "",
       "deadline": null,
       "start": null,
@@ -808,12 +808,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "39502588da84a33692e9",
+      "id": "6da68b5799b465b86d32",
       "title": "Research Engineer, Production Model Post-Training",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5112018008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Z\u00fcrich, CH",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "description": "",
       "deadline": null,
       "start": null,
@@ -821,12 +821,12 @@
       "source": "Anthropic"
     },
     {
-      "id": "6da68b5799b465b86d32",
+      "id": "39502588da84a33692e9",
       "title": "Research Engineer, Production Model Post-Training",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5112018008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "location": "Z\u00fcrich, CH",
       "description": "",
       "deadline": null,
       "start": null,
@@ -1172,45 +1172,6 @@
       "source": "Anthropic"
     },
     {
-      "id": "853f4b8e76cfc7c29fe1",
-      "title": "Security Architect, Applied AI",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507180008",
-      "category": "roles",
-      "organization": "Anthropic",
-      "location": "Munich, Germany",
-      "description": "",
-      "deadline": null,
-      "start": null,
-      "discovered": "2026-12-12T07:56:28.747092+00:00",
-      "source": "Anthropic"
-    },
-    {
-      "id": "08fdf64c154dda3eaa02",
-      "title": "Security Architect, Applied AI",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507184008",
-      "category": "roles",
-      "organization": "Anthropic",
-      "location": "London, UK",
-      "description": "",
-      "deadline": null,
-      "start": null,
-      "discovered": "2026-12-12T07:56:28.747092+00:00",
-      "source": "Anthropic"
-    },
-    {
-      "id": "b9c3b6a9d12d92e40a5e",
-      "title": "Security Architect, Applied AI ",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507172008",
-      "category": "roles",
-      "organization": "Anthropic",
-      "location": "Paris, France",
-      "description": "",
-      "deadline": null,
-      "start": null,
-      "discovered": "2026-12-12T07:56:28.747092+00:00",
-      "source": "Anthropic"
-    },
-    {
       "id": "a6ba773a25deb157a2c8",
       "title": "Security Data Engineer",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462966008",
@@ -1455,6 +1416,19 @@
       "deadline": null,
       "start": null,
       "discovered": "2026-12-12T07:56:28.747092+00:00",
+      "source": "Anthropic"
+    },
+    {
+      "id": "a7a571830f1fdc68454d",
+      "title": "Staff+ Research Engineer, RL Data",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008",
+      "category": "roles",
+      "organization": "Anthropic",
+      "location": "San Francisco, CA",
+      "description": "",
+      "deadline": null,
+      "start": null,
+      "discovered": "2026-12-15T12:19:57.370683+00:00",
       "source": "Anthropic"
     },
     {
@@ -2915,7 +2889,7 @@
     },
     {
       "id": "b6254f929db11e080983",
-      "title": "Researcher, Cyber Safety Training",
+      "title": "Researcher, Safety Training - Frontier Risks and Robustness",
       "url": "https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000",
       "category": "roles",
       "organization": "OpenAI",
