@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:58:36.498186+00:00",
+  "updated": "2026-12-24T20:56:43.081298+00:00",
   "items": [
     {
       "id": "7a703ed4f90440765bf7",
@@ -184,19 +184,6 @@
       "source": "Anthropic"
     },
     {
-      "id": "abdb4821fa7338053ed7",
-      "title": "Cybersecurity Sales Specialist",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
-      "category": "roles",
-      "organization": "Anthropic",
-      "location": "Seoul, South Korea",
-      "description": "",
-      "deadline": null,
-      "start": null,
-      "discovered": "2026-12-14T05:58:43.208484+00:00",
-      "source": "Anthropic"
-    },
-    {
       "id": "949ebfb97f36acfd12a2",
       "title": "Cybersecurity Sales Specialist",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5449091008",
@@ -207,6 +194,19 @@
       "deadline": null,
       "start": null,
       "discovered": "2026-12-12T07:56:28.747092+00:00",
+      "source": "Anthropic"
+    },
+    {
+      "id": "abdb4821fa7338053ed7",
+      "title": "Cybersecurity Sales Specialist",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008",
+      "category": "roles",
+      "organization": "Anthropic",
+      "location": "Seoul, South Korea",
+      "description": "",
+      "deadline": null,
+      "start": null,
+      "discovered": "2026-12-14T05:58:43.208484+00:00",
       "source": "Anthropic"
     },
     {
@@ -483,38 +483,25 @@
       "source": "Anthropic"
     },
     {
+      "id": "f1d7ccf01af8b573f482",
+      "title": "Regional Research Economist, Economic Research",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
+      "category": "roles",
+      "organization": "Anthropic",
+      "location": "Seoul, South Korea",
+      "description": "",
+      "deadline": null,
+      "start": null,
+      "discovered": "2026-12-12T07:56:28.747092+00:00",
+      "source": "Anthropic"
+    },
+    {
       "id": "1edc1e881ab3e1b6bdf9",
       "title": "Regional Research Economist, Economic Research",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
       "category": "roles",
       "organization": "Anthropic",
       "location": "Sydney, Australia",
-      "description": "",
-      "deadline": null,
-      "start": null,
-      "discovered": "2026-12-12T07:56:28.747092+00:00",
-      "source": "Anthropic"
-    },
-    {
-      "id": "0aef5016e989d8f05565",
-      "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
-      "category": "roles",
-      "organization": "Anthropic",
-      "location": "London, UK",
-      "description": "",
-      "deadline": null,
-      "start": null,
-      "discovered": "2026-12-12T07:56:28.747092+00:00",
-      "source": "Anthropic"
-    },
-    {
-      "id": "07828f6ceb142ac7c023",
-      "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
-      "category": "roles",
-      "organization": "Anthropic",
-      "location": "Singapore",
       "description": "",
       "deadline": null,
       "start": null,
@@ -548,12 +535,25 @@
       "source": "Anthropic"
     },
     {
-      "id": "f1d7ccf01af8b573f482",
+      "id": "0aef5016e989d8f05565",
       "title": "Regional Research Economist, Economic Research",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
       "category": "roles",
       "organization": "Anthropic",
-      "location": "Seoul, South Korea",
+      "location": "London, UK",
+      "description": "",
+      "deadline": null,
+      "start": null,
+      "discovered": "2026-12-12T07:56:28.747092+00:00",
+      "source": "Anthropic"
+    },
+    {
+      "id": "07828f6ceb142ac7c023",
+      "title": "Regional Research Economist, Economic Research",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
+      "category": "roles",
+      "organization": "Anthropic",
+      "location": "Singapore",
       "description": "",
       "deadline": null,
       "start": null,
